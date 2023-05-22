@@ -1,11 +1,17 @@
 ### **I . Identifying Objectives,Functions and Constraints**
 |Sr.No|Questions|Answers|Identification|
 
-## **1.0 Identify objectives**
+## **1.0 Identify Objectives**
 |Sr.No|Objectives|
 
-Definition:Design an I.C. engine for automobiles consisting ON and OFF indicators,generating work by converting chemical energy into mechanical energy and taking mixture of air fuel as input,which can be portable and of angular bent v shape.
+Definition:
+
 ## **2.0 Identify Functions**
 |Sr.No|Functions|
 
-Definition:Design an I.C. engine for automobile consisting ON and OFF indicators,generators work by converting chemical energy into mechanical energy and taking mixture of air fuel as input,which can be portabe and of angular bent v shape.
+Definition:
+
+## **3.0 Identify Constraints**
+|Sr.No|Constraints|
+
+### **PROBLEM DEFINITION**
