@@ -16,7 +16,7 @@
 | Cost               | Low         | Medium      | High        |
 | Maintenance        | Easy        | Moderate    | Difficult   |
 
-FUNCTIONAL TREE
+## FUNCTIONAL TREE
 
 ![3](https://github.com/D-Div-2023/D_3/assets/131357974/0a82731f-b7a7-45bf-818b-fb153d153fa5)
 
@@ -24,12 +24,12 @@ FUNCTION CLUSTER DIAGRAM
 
 ![1](https://github.com/D-Div-2023/D_3/assets/131357974/018d0255-d464-47a9-8a78-e45aa8b99db7)
 
-SUB SYSTEM IDENTIFIED
+## SUB SYSTEM IDENTIFIED
 
 
 ![ada0fd56-0071-4578-baa1-272b9a864c9d](https://github.com/D-Div-2023/D_3/assets/131357974/c5c76a97-c3b7-4cf9-8453-7c2ae7d4a341)
 
-DESIGN IDEAS
+##DESIGN IDEAS
 
 ![ed2a9c89-1b2e-4eab-8030-9143525e6c75](https://github.com/D-Div-2023/D_3/assets/131357974/6955a292-bfb7-470c-bbe5-0e5bfd9f4bbb)
 
