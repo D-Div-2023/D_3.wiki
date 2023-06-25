@@ -13,3 +13,33 @@
 <!--EndFragment-->
 </body>
 </html>
+COncept Generation
+
+
+1 W Arrangement
+
+![image](https://github.com/D-Div-2023/D_3/assets/131357975/2b53f328-bb99-4061-9207-4023f6382ed3)
+
+2 Inline Arrangement
+
+
+
+![image](https://github.com/D-Div-2023/D_3/assets/131357975/d5560833-d6b4-42c3-8402-0f44a276e6ee)
+
+3 X shaped Arrangement
+
+
+
+![image](https://github.com/D-Div-2023/D_3/assets/131357975/89bac579-b85c-4fca-b075-16e603cf97ae)
+
+4 V shaped Arrangement
+
+![image](https://github.com/D-Div-2023/D_3/assets/131357975/1a82bdec-11f9-4756-b296-a5674933142f)
+
+
+
+
+
+
+
+
