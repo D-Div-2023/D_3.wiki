@@ -1,7 +1,5 @@
 
-<html>
-<body>
-<!--StartFragment--><h1 style="box-sizing: border-box; font-size: 2em; margin-top: 0px !important; margin-right: 0px; margin-bottom: 16px; margin-left: 0px; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(31, 35, 40); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Functions From User And Design Perspective</h1>
+### 3.1 Functions From User Perspective ### 
 
 |Sr no. | Functions from User perspective | Functions from Designer perspective
 |-- | -- | --
@@ -16,13 +14,7 @@
 |9. | Good balance of power | Good balance of power
 |10. | Controlling air flow in & out of the cylinder & fuel deployment | Controlling air flow in & out of the cylinder & fuel deployment
 
-<!--EndFragment-->
-
-<html>
-<body>
-<!--StartFragment-->
-
-MORPHOLOGICAL CHART 
+### 3.3 Morphological Chart ### 
 
 |Sr no | Sub-functions | Mean 1 | Mean 2 | Mean 3
 |----- | -- | -- | -- | --
@@ -32,6 +24,3 @@ MORPHOLOGICAL CHART
 |4. | MATERIAL | Acrylic sheet![image](https://github.com/D-Div-2023/D_3/assets/131357975/7a7351fb-4b8c-43be-9570-caa2fff5bfdf)| Nylon Sheet ![image](https://github.com/D-Div-2023/D_3/assets/131357975/e5704d33-76a5-472a-9ade-0e83b787ee9d)| PVC![image](https://github.com/D-Div-2023/D_3/assets/131357975/4fbb13e3-3041-499a-b42c-a3f50cb458a3)
 
 
-<!--EndFragment-->
-</body>
-</html>
