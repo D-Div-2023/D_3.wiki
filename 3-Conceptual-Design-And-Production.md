@@ -2,6 +2,8 @@
 <body>
 <!--StartFragment-->
 
+MORPHOLOGICAL CHART 
+
 |Sr no | Sub-functions | Mean 1 | Mean 2 | Mean 3
 |----- | -- | -- | -- | --
 |1. | INDICATOR | LED ![image](https://github.com/D-Div-2023/D_3/assets/131357975/2c2094b9-3dca-44c0-ba7b-621bc8eff885)| Buzzer![image](https://github.com/D-Div-2023/D_3/assets/131357975/e03c08c6-b837-44db-8a98-44edc9b0dc1d)| LCD screen![image](https://github.com/D-Div2023/D_3/assets/131357975/0aa1f596-3869-48ef-ae5f-68f293dc8dfb)
