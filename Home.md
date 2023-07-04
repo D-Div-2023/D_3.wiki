@@ -1,6 +1,6 @@
 ### INTRODUCTION ### 
 
-### **TEAM MEMBERS**
+ **TEAM MEMBERS**
 
 |SL.NO|Name|SRN|Roll.NO|Photo|
 |-----|----|---|-------|-----|
