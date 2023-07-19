@@ -1,8 +1,8 @@
 |Consumable|Specification|Quantity|Total Weight(kg)|Unit Emboided Energy|Total EmboidedEnergy|
 |----------|-------------|--------|----------------|--------------------|--------------------|
-|Aluminium Crankshaft|Length:13cm,diameter:0.4cm|
-|Plastic piston|diameter:32mm,length:4cm|
-|Acrylic support|Shape:
-|Toothpick|Length:30mm|
-|Cam Hand|Material:Foam Sheet|
+|Aluminium Crankshaft|Length:13cm,diameter:0.4cm|1|0.03|
+|Plastic piston|diameter:32mm,length:4cm|4|0.04|
+|Acrylic support|Shape:|2|0.2|
+|Toothpick|Length:30mm|8||||
+|Cam Hand|Material:Foam Sheet|8||||
 |Total| |
