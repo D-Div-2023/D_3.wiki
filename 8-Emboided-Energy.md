@@ -5,4 +5,4 @@
 |Acrylic support|Shape:|2|0.2|
 |Toothpick|Length:30mm|8||||
 |Cam Hand|Material:Foam Sheet|8||||
-|Total| |0.27|
+|Total| ||0.27|
